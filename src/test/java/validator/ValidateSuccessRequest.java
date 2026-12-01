@@ -1,8 +1,7 @@
-package utils;
+package validator;
 
 import io.restassured.response.Response;
 import org.testng.Assert;
-import java.io.File;
 
 
 public class ValidateSuccessRequest {

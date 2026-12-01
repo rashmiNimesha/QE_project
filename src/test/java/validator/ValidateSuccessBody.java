@@ -1,4 +1,4 @@
-package utils;
+package validator;
 
 import io.restassured.response.Response;
 import org.testng.Assert;

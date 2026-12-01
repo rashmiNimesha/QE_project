@@ -1,11 +1,10 @@
 package tests;
 
-import helper.APIHelper;
+import functions.APIHelper;
 import io.restassured.response.Response;
-import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
-import utils.ValidateSuccessBody;
-import utils.ValidateSuccessRequest;
+import validator.ValidateSuccessBody;
+import validator.ValidateSuccessRequest;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -32,7 +31,7 @@ public class UserApiTest extends BaseTest {
         ValidateSuccessRequest.validateResponse(
                 response,
                 SUCCESS_OK,
-                "src/test/java/schemas/userSchema.json"
+                "schemas/userSchema.json"
         );
 
         ValidateSuccessBody.validateResponseBody(

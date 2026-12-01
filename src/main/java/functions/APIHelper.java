@@ -1,13 +1,12 @@
-package helper;
+package functions;
 
+import io.restassured.RestAssured;
 import io.restassured.response.Response;
-
-import static io.restassured.RestAssured.given;
 
 public class APIHelper {
 
     public static Response getUserById(int id) {
-        return given()
+        return RestAssured.given()
                 .when()
                 .get("/users/" + id)
                 .then()
